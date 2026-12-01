@@ -54,20 +54,7 @@ As a Full Stack MERN developer, I'm excited about learning new programming skill
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abubakar-51215&theme=radical" alt="Profile Summary" />
     <br><br>
     <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=abubakar-51215&theme=radical&hide_border=true&border_radius=12&short_numbers=true&card_width=400&stroke=8D6F15&fire=FF652F&exclude_days=Sun%2CSat" alt="GitHub Streak" /></a>
-    <img src="https://github-readme-stats.vercel.app/api?username=abubakar-51215&card_width=400&show_icons=true&theme=radical&hide_border=true&border_radius=12&include_all_commits=true" alt="GitHub Stats" />
-    <br><br>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abubakar-51215&layout=compact&theme=radical&card_width=400&hide_border=true&border_radius=12" alt="Top Languages" />
   </div>
-</div>
-
-<br><br>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abubakar-51215/abubakar-51215/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abubakar-51215/abubakar-51215/output/github-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/abubakar-51215/abubakar-51215/output/github-snake.svg">
-</picture>
 </div>
 
 <br><br>
@@ -80,8 +67,7 @@ I am always open to exploring new projects and opportunities. Let's connect and 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abubaker-amir-6763b5320/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR_TWITTER_USERNAME)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/YOUR_STACKOVERFLOW_ID)
-[![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://app.slack.com/client/T07FW94DP50/C07FYPENHNY)
+
 
 </div>
 
